@@ -126,6 +126,12 @@ CI дополнительно проверяет зависимости, ком�
 ## Структура
 
 ```text
+git clone https://github.com/<USERNAME>/<REPO>.git
+cd <REPO>
+python -m venv .venv
+source .venv/bin/activate      # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+python main.py
 src/sgp4_part1/   пакет, CLI, проверка TLE, сетка времени, адаптер SGP4
 examples/         учебный TLE Vanguard 1
  tests/           unit-тесты проверки входных данных
