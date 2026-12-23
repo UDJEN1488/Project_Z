@@ -1,3 +1,5 @@
+[test_trajectory.py](https://github.com/user-attachments/files/36768369/test_trajectory.py)
+[trajectory.py](https://github.com/user-attachments/files/36768367/trajectory.py)
 # SGP4 — часть 1: расчёт положения и скорости КА
 
 Учебный Python-проект для первой части задания по цифровой практике: чтение одного TLE и расчёт положения и скорости космического аппарата с помощью модели SGP4.
